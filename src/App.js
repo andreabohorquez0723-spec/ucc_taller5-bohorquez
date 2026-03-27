@@ -17,8 +17,7 @@ function App() {
 
   return (
     <div style={{ padding: "20px" }}>
-      <h1>CRUD de Tareas</h1>
-
+      <h1>CRUD de Tareas React</h1>
       <input
         value={nuevaTarea}
         onChange={(e) => setNuevaTarea(e.target.value)}
