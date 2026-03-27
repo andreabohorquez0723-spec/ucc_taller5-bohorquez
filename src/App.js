@@ -21,7 +21,7 @@ function App() {
       <input
         value={nuevaTarea}
         onChange={(e) => setNuevaTarea(e.target.value)}
-        placeholder="Escribe una tarea"
+        placeholder="Ingrese una tarea"
       />
 
       <button onClick={agregarTarea}>Agregar</button>
